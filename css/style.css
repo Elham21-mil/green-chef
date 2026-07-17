@@ -676,7 +676,7 @@ font-size:25px;
     width:100%;
     min-height:100vh;
 
-    background:url("../images/f3.jpg") center center/cover no-repeat;
+    background:url("https://res.cloudinary.com/ioypn90m/image/upload/v1784268914/f3_oqto0q.jpg") center center/cover no-repeat;
 
     display:flex;
     justify-content:center;
@@ -1062,6 +1062,7 @@ background:#214d21;
 color:white;
 
 padding:60px 8% 25px;
+margin: 0 auto;
 
 }
 
